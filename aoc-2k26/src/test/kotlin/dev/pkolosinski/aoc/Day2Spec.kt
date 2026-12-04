@@ -13,12 +13,12 @@ internal class Day2Spec : FunSpec({
             "vbgyor" to 30,
             "vvvvvv" to 35,
         ) { (input, expected) ->
-            task1Solution(input) shouldBe expected
+            Day2.task1Solution(input) shouldBe expected
         }
 
         test("get solution for real input") {
             val input = getResourceAsText("day2.txt")
-            val result = task1Solution(input)
+            val result = Day2.task1Solution(input)
             println(result)
         }
     }
@@ -31,12 +31,12 @@ internal class Day2Spec : FunSpec({
             "groovyyoyo" to 55,
             "roygbvroygbvroygbv" to 103,
         ) { (input, expected) ->
-            task2Solution(input) shouldBe expected
+            Day2.task2Solution(input) shouldBe expected
         }
 
         test("get solution for real input") {
             val input = getResourceAsText("day2.txt")
-            val result = task2Solution(input)
+            val result = Day2.task2Solution(input)
             println(result)
         }
     }
